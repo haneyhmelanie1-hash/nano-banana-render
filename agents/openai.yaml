@@ -1,0 +1,3 @@
+interface:
+  display_name: "Nano Banana skill"
+  short_description: "通过指定站点生成图片、视频、音频，查询结果并按授权写回画布"
